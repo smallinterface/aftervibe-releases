@@ -1,0 +1,37 @@
+name: Bug report
+description: Something was wrongly deleted, wrongly kept, or doesn't work properly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Hide anything in paths or project names that you don't want to make public. Report security problems through the Security tab instead of an issue. You can write in English or Korean.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Deleted something it shouldn't have
+        - Kept something that could be deleted
+        - The app freezes or looks wrong
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe what you expected, what actually happened, and how to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: record
+    attributes:
+      label: Reason shown in the app
+      description: Copy the reason for that item from the plan or History.
+  - type: input
+    id: version
+    attributes:
+      label: Environment
+      placeholder: macOS 15.5, Aftervibe 0.2.0
+    validations:
+      required: true

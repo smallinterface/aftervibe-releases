@@ -1,0 +1,25 @@
+name: Suggest a cleanup target
+description: Add a new tool or path as a rule
+labels: [rule]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and path
+      placeholder: Deno, ~/Library/Caches/deno
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to official documentation or source code that shows what the path is
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: What happens if it's deleted?
+      description: Say whether it is recreated on its own, and whether it can contain data the user put there.
+    validations:
+      required: true
